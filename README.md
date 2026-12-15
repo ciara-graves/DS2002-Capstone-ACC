@@ -11,6 +11,12 @@ Each URL is pulled daily. Torvik is downloaded once per day and ESPN is pulled w
 ## Live API:
 Link to our live API address with its routes: https://ciaragraves.pythonanywhere.com/docs
 
+## Notebook & Instructions to Run:
+Link to notebook (also uploaded in notebook folder): https://drive.google.com/file/d/1TnuvTBR8VHDIeeghUybo99fK3aUZJLKv/view?usp=sharing
+Link to shared Google Drive (also uploaded in notebook folder):https://docs.google.com/presentation/d/1J_HlzcaNkisAKxT3QE_QbQ9hiY6jkhUkes5_ontAEUQ/edit?usp=sharing
+
+**Instructions to run:** Run all cells consecutively. If there are issues with uploaded the Torvik file for that day or the file containing all historic data, both are found under the data section. Chunk 4 asks for that days' Torvik file, titled `2027_team_results.csv` in both the Google Drive and "data" folder of this repo. Chunk 5 looks for the historic Torvik data file, titled `2027_team_results_daily.csv` in both the Google Drive and "data" folder of this repo.
+
 ## Reflection Questions:
 ### Q1. The crosswalk. Which names failed to match, how did you fix them, and what would have happened to your answers if one ACC school had gone unmatched?
 
