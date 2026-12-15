@@ -6,7 +6,7 @@ Repo for DS 2002 Capstone F26
 
 **ESPN:** https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard
 
-Each URL is pulled daily. Torvik is downloaded once per day and ESPN is pulled within the notebook. Both are pulled daily, as we need the most recent data for our notebook.
+Each URL is pulled daily. Torvik is downloaded once per day and ESPN is pulled within the notebook. Both are pulled daily, as we need the most recent data for our notebook. **Last pull 12/14/26.**
 
 ## Live API:
 Link to our live API address with its routes: https://ciaragraves.pythonanywhere.com/docs
